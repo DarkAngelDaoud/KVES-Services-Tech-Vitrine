@@ -15,9 +15,9 @@ Ce portail **complète** les vitrines individuelles existantes sans les remplace
 
 | Produit | Vitrine (« Découvrir ») | Application (« Ouvrir l’application ») |
 | --- | --- | --- |
-| Auto-Manag KVES | https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/ | https://auto-manag-kves.github.io/Auto-Manag-KVES/ |
+| Auto Manag KVES | https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/ | https://auto-manag-kves.github.io/Auto-Manag-KVES/ |
 | Coach-Mass KVES | https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/ | https://coach-mass-kves.github.io/Coach-Mass-KVES/ |
-| BadgeQuest KVES | Non publiée (vitrine dédiée absente) | https://darkangeldaoud.github.io/badgequest-offline/ |
+| BadgeQuest Offline | Non publiée (vitrine dédiée absente) | https://darkangeldaoud.github.io/badgequest-offline/ |
 
 ## Déploiement
 
