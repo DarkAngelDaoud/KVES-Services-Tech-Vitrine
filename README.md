@@ -1,6 +1,6 @@
-# Services & Tech KVES — Portail central
+# KVES Services & Tech Vitrine — Portail central
 
-Portail web **mobile-first**, sans dépendance externe et sans JavaScript, présentant les trois applications de **Services & Tech KVES** et renvoyant vers leurs URL applicatives vérifiées (et vers leurs vitrines dédiées lorsqu’elles existent).
+Portail web **mobile-first**, sans dépendance externe et sans JavaScript, présentant les trois applications de **KVES** et renvoyant vers leurs URL applicatives vérifiées (et vers leurs vitrines dédiées lorsqu’elles existent).
 
 Ce portail **complète** les vitrines individuelles existantes sans les remplacer ni modifier leurs dépôts.
 
@@ -15,9 +15,9 @@ Ce portail **complète** les vitrines individuelles existantes sans les remplace
 
 | Produit | Vitrine (« Découvrir ») | Application (« Ouvrir l’application ») |
 | --- | --- | --- |
-| Auto-Manag KVES | https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/ | https://auto-manag-kves.github.io/Auto-Manag-KVES/ |
-| Coach-Mass KVES | https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/ | https://coach-mass-kves.github.io/Coach-Mass-KVES/ |
-| BadgeQuest KVES | Non publiée (vitrine dédiée absente) | https://darkangeldaoud.github.io/badgequest-offline/ |
+| KVES Auto Manag | https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/ | https://auto-manag-kves.github.io/Auto-Manag-KVES/ |
+| KVES Coach Mass | https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/ | https://coach-mass-kves.github.io/Coach-Mass-KVES/ |
+| KVES BadgeQuest | Non publiée (vitrine dédiée absente) | https://darkangeldaoud.github.io/badgequest-offline/ |
 
 ## Déploiement
 
